@@ -24,7 +24,7 @@ Pequenos lojistas precisam controlar vendas, estoque, caixa e notas fiscais, mas
 ## Arquitetura
 
 ```mermaid
-flowchart LR
+flowchart TD
     U[Lojista] --> R[Roteador e controllers]
     R --> S[Serviços de negócio]
     S --> D[(MySQL, dados separados por empresa)]
